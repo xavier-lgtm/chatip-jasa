@@ -11,7 +11,7 @@
       hint: "Rp 2.000 per km, bisa antar banyak pesanan dalam satu rute."
     },
     tinggal: {
-      nama: "Barang ketinggalan",
+      nama: "Antar Barang",
       perKm: 2000,
       hint: "Rp 2.000 per km, kurir ambil dari kos dan antar ke kampus."
     }
